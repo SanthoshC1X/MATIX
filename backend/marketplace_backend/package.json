@@ -1,0 +1,23 @@
+{
+  "name": "marketplace_backend",
+  "version": "1.0.0",
+  "description": "Marketplace Backend - Node.js Express server for dual-app marketplace platform",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["marketplace", "backend", "express", "ecommerce"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "firebase-admin": "^12.0.0",
+    "pg": "^8.11.0"
+  }
+}
